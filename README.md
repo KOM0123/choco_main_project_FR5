@@ -1,5 +1,12 @@
 # choco
 
+> [!NOTE]
+> **개인 포트폴리오용 복사본** · 원본: `unitydt-ros2-class2-2026/choco_main_project_03` (교육과정 팀 조직 레포, 비공개)
+> 브랜치·커밋 기록을 그대로 옮겨 왔습니다.
+>
+> - **팀**: CHOCO 3인 (김예은, 김찬중, 권오민) · 2026.11 – 12
+> - **내 담당 (권오민) · 파트 2 색 큐브 공급·회수**: 색 검출(HSV), 카메라 보정, 빈 자리 찾기, GUI — 자세한 분담은 [팀원 역할](#팀원-역할)
+
 비전 인식과 강화학습 기반 주문형 큐브 정렬·적재 로봇 시스템 (3차 메인프로젝트, 팀 CHOCO)
 
 ![PURPLE 3 주문 시연 (12/2, 빨리 감기)](docs/images/demo_purple3.gif)
@@ -47,7 +54,7 @@ Isaac Lab 밀기 학습 프로젝트는 별도 저장소에서 관리한다. 이
 
 ```bash
 sudo apt install -y git-lfs && git lfs install    # PC 마다 1회
-git clone https://github.com/unitydt-ros2-class2-2026/choco_main_project_03.git ~/choco_ws
+git clone https://github.com/KOM0123/choco_main_project_FR5.git ~/choco_ws
 cd ~/choco_ws
 ./scripts/setup-git-hooks.sh                      # 클론마다 1회
 ```
